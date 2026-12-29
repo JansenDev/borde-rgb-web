@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Borde RGB · Luces en los bordes de tu pantalla Android</title>
+<meta name="description" content="App gratuita para Android que pone luces de colores en movimiento por los bordes de tu pantalla de bloqueo y de inicio, sin perder tu imagen de fondo.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Borde RGB">
+<meta property="og:description" content="Luces de colores en movimiento por los bordes de tu pantalla de bloqueo, en Android.">
+<meta property="og:url" content="https://jansendev.github.io/borde-rgb-web/">
+<meta property="og:image" content="https://jansendev.github.io/borde-rgb-web/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body data-estilo="gamer">
+<div class="borde" id="borde" aria-hidden="true"><div class="halo"><i></i></div><div class="linea"><i></i></div></div>
+
+<header>
+  <nav class="ancho" aria-label="Secciones">
+    <a class="marca" href="#inicio"><img src="icono.svg" alt="" width="34" height="34">Borde RGB</a>
+    <a href="#ajustes">Ajustes</a>
+    <a href="#fondo">Tu fondo</a>
+    <a href="#instalar">Instalar</a>
+  </nav>
+  <div class="ancho portada" id="inicio">
+    <p class="reloj" aria-hidden="true"><b id="hora">10:24</b><span id="fecha">lunes, 28 de diciembre</span></p>
+    <h1>Enciende el borde de tu pantalla</h1>
+    <p class="entrada">Luces de colores que recorren los bordes de tu bloqueo y tu inicio. Esta página lleva el borde puesto: así se verá en tu Android.</p>
+    <a class="descarga" href="https://github.com/JansenDev/borde-rgb-web/releases/latest/download/BordeRGB.apk">Descargar para Android</a>
+    <p class="version" id="version">Gratis. Para Android 8 o posterior.</p>
+    <p class="probar" id="probar">Cambia el borde de esta página</p>
+    <div class="estilos" id="estilos" role="group" aria-labelledby="probar">
+      <button type="button" data-estilo="sutil">Sutil</button>
+      <button type="button" data-estilo="gamer">Gamer</button>
+      <button type="button" data-estilo="neon">Neón fuerte</button>
+      <button type="button" data-estilo="cometa">Cometa</button>
+      <button type="button" data-estilo="relax">Relax</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="ajustes"><div class="ancho dos">
+  <img class="captura" src="panel.jpg" width="600" height="1334" alt="Panel de Borde RGB con estilos listos, colores, efecto, velocidad, resplandor y grosor, y el borde encendido alrededor." loading="lazy">
+  <div>
+    <h2>Lo ajustas mientras lo ves</h2>
+    <p class="guia">Parte de un estilo listo y cámbialo a tu gusto. La vista previa ocupa toda la pantalla.</p>
+    <dl>
+      <div><dt>Colores</dt><dd>Cinco paletas, o la tuya con hasta seis colores.</dd></div>
+      <div><dt>Movimiento</dt><dd>Giro, cometa, pulso o respiración, a la velocidad que quieras.</dd></div>
+      <div><dt>Cada lado por separado</dt><dd>Grosor y distancia al filo distintos en cada borde, por si la funda te tapa uno.</dd></div>
+      <div><dt>Con tu música</dt><dd>El borde late con los graves de lo que suena en el teléfono.</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="bateria"><div class="ancho">
+  <h2><label for="nivel">También puede marcar tu batería</label></h2>
+  <p class="guia">El borde se llena de abajo hacia arriba según la carga. Mueve el control y mira los lados de la página.</p>
+  <div class="control"><input id="nivel" type="range" min="0" max="100" value="100"><output id="valor" for="nivel">100 %</output></div>
+</div></section>
+
+<section id="fondo"><div class="ancho dos">
+  <h2>Tu imagen de fondo se queda</h2>
+  <div>
+    <p>Android solo permite un fondo por pantalla, así que Borde RGB copia el que ya tienes y dibuja la luz encima. También puedes elegir una foto para el bloqueo y otra para el inicio, moverlas, acercarlas y oscurecerlas.</p>
+    <p class="nota">Desde Android 13, copiar el fondo actual pide el acceso a todos los archivos. La app lo usa solo para eso y puedes quitárselo después. Si prefieres no darlo, elige la foto de tu galería.</p>
+  </div>
+</div></section>
+
+<section><div class="ancho dos">
+  <h2>Antes de instalarla</h2>
+  <ul>
+    <li><b>Gasta algo más de batería</b> que un fondo fijo. Puedes bajarla a 30 cuadros por segundo o detenerla con 20 % o menos.</li>
+    <li><b>La música pide permiso de «grabar audio».</b> Solo lee lo que suena en el teléfono: no usa el micrófono ni guarda nada.</li>
+    <li><b>La app no usa internet.</b> Tus fotos y ajustes no salen del teléfono.</li>
+    <li><b>No se ve en la pantalla siempre activa</b>, solo al encender el teléfono.</li>
+    <li><b>Los temas con video no se copian.</b> En ese caso, elige una foto.</li>
+  </ul>
+</div></section>
+
+<section id="instalar"><div class="ancho dos">
+  <div>
+    <h2>Instálala en un minuto</h2>
+    <p class="guia">No está en Google Play, así que tu teléfono pedirá confirmar la instalación.</p>
+    <a class="descarga" href="https://github.com/JansenDev/borde-rgb-web/releases/latest/download/BordeRGB.apk">Descargar para Android</a>
+  </div>
+  <ol>
+    <li><b>Abre el archivo descargado</b> y permite instalar apps desde tu navegador.</li>
+    <li><b>Elige un estilo</b> y ajusta el borde hasta que te guste.</li>
+    <li><b>Toca «Poner como fondo»</b> y luego «Conservar mi imagen». Elige bloqueo, inicio o ambos.</li>
+  </ol>
+</div></section>
+</main>
+
+<footer><div class="ancho">
+  <span>Borde RGB, de JansenDev</span>
+  <a href="https://github.com/JansenDev/borde-rgb-web/releases">Todas las versiones</a>
+  <a href="https://jansendev.github.io/apps/">Más programas</a>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
